@@ -1,15 +1,15 @@
 * [Home](Home)
 * Getting started
   * [Installation](Installation)
-  * [Basic usage](BasicUsage)
+  * [Basic usage](Basic usage)
 * API reference
   * [FormObject](FormObject)
   * [FormStore](FormStore)
   * [FormObjectBuilder](FormObjectBuilder)
   * [FormObjectOptions](FormObjectOptions)
-  * [@Attribute](AttributeDecorator)
-  * [@BelongsTo](BelongsToDecorator)
-  * [@HasMany](HasManyDecorator)
+  * [@Attribute](Attribute decorator)
+  * [@BelongsTo](BelongsTo decorator)
+  * [@HasMany](HasMany decorator)
 * Guides
   * [BaseFormObject](BaseFormObject)
 * Contributing
