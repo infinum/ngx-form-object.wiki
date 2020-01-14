@@ -1,6 +1,7 @@
 * [Home](Home)
 * Getting started
   * [Installation](Installation)
+  * [Basic usage](BasicUsage)
 * API reference
   * [FormObject](FormObject)
   * [FormStore](FormStore)
