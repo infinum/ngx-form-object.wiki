@@ -1,4 +1,3 @@
-# TODO
 
   - [ ] Add support for custom isChanged method
   - [ ] Update README with information about `build` functions
