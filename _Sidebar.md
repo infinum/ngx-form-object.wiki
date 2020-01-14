@@ -7,4 +7,7 @@
   * [FormStore](FormStore)
   * [FormObjectBuilder](FormObjectBuilder)
   * [FormObjectOptions](FormObjectOptions)
+  * [@Attribute](AttributeDecorator)
+  * [@BelongsTo](BelongsToDecorator)
+  * [@HasMany](HasManyDecorator)
 * [TODO](TODO)
